@@ -131,5 +131,7 @@ Run only what the current phase needs and stop the rest (`docker compose stop`, 
 <img width="1917" height="886" alt="image" src="https://github.com/user-attachments/assets/eaed1687-2ef0-420e-aa6a-5ab798a64740" />
 <img width="1915" height="889" alt="image" src="https://github.com/user-attachments/assets/da58ba95-a521-4dc5-8c4f-d50d4f778f83" />
 
+## Author
 
+Advait Hegde
 
